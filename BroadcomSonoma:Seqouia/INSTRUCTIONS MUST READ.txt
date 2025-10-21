@@ -1,0 +1,8 @@
+Instructions: Broadcom for Sonoma and Sequoia
+1. Boot to MacOS
+2. Run OpenCore-Patcher.pkg
+3. Open OpenCore Legacy Patcher
+4. Run Post Install Patch
+5. Run "Modern Wireless" Patch
+6. Reset NVRAM
+Done!
